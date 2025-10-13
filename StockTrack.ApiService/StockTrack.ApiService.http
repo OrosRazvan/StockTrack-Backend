@@ -1,0 +1,6 @@
+@StockTrack.ApiService_HostAddress = http://localhost:5188
+
+GET {{StockTrack.ApiService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
